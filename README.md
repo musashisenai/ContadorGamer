@@ -45,7 +45,7 @@ npm install
 npm start
 ```
 
-´´´
+---
 
 # Conceitos trabalhados
 * Componentes;
@@ -55,7 +55,7 @@ npm start
 * Estilização;
 * Lógica Básica.
 
-´´´
+---
 
 # 💡 Frase Importante
 
@@ -64,7 +64,7 @@ npm start
 >Programação é Criar, testar e experimentar.
 
 
-´´´
+---
 
 # Licença
 Projeto livre para fins educacionais.

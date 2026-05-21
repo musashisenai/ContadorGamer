@@ -1,43 +1,45 @@
 //Importa o React e o useState
 //useState serve para criar valores que podem mudar na tela
 
-import React, {useState} from "react";
+import React, { useState } from "react";
 //Importa componentes nativos do react native
-import { 
+import {
   View,//caixa / área da tela
   Text, //Textos
   Button, //Botão
   StyleSheet,//Estilos
   TouchableOpacity//Botão customizável
 
- } from "react-native-web";
+} from "react-native-web";
 
- //Componente principal APP
-export default function Jogador1(){
+//Componente principal APP
+export default function Jogador1() {
   //Cria um estado (variavel php) chamado "pontos"
   //Pontos = valor atual
   //setPontos = função para alterar o valor
   //0 = valor inicial
-  const [pontos,setPontos] = useState(0);
+  const [pontos, setPontos] = useState(0);
 
   //Função para aumentar 1 ponto
 
-  function aumentar(){
+  function aumentar() {
     //Pega o valor auto e soma +1
-    setPontos(pontos+1);
+    setPontos(pontos + 1);
   }
-//Função para diminuir 1 ponto
-  function diminuir(){
-    //Pega o valor auto e subtrai -1
-    setPontos(pontos-1);
+
+    function diminuir() {
+    //Pega o valor auto e soma +1
+
+    if(pontos > 0)
+    setPontos(pontos - 1);
   }
-//Função para resetar o contaddor
-  function resetar(){
+  //Função para resetar o contaddor
+  function resetar() {
     //Volta o valor para 0
     setPontos(0);
   }
-// Tudo que esta no RETURN aparece na tela
-  return(
+  // Tudo que esta no RETURN aparece na tela
+  return (
     //View principal do APP
     <View style={styles.container}>
       {/* Titulo do APP */}
@@ -49,15 +51,16 @@ export default function Jogador1(){
       {/* Área dos botões +1 e -1 */}
       <View style={styles.areaBotoes}>
         <TouchableOpacity onPress={aumentar} style={styles.botao}>
-            <Text style={styles.textoBotao}>+1</Text>
-          </TouchableOpacity>
+          <Text style={styles.textoBotao}>+1</Text>
+        </TouchableOpacity>
         <TouchableOpacity onPress={diminuir} style={styles.botao}>
-            <Text style={styles.textoBotao}>-1</Text>
-          </TouchableOpacity>
+          <Text style={styles.textoBotao}>-1</Text>
+        </TouchableOpacity>
       </View>
-        <TouchableOpacity onPress={resetar} style={styles.botaoReset}>
-            <Text style={styles.textoBotao}>Resetar</Text>
-          </TouchableOpacity>
+      <TouchableOpacity onPress={resetar} style={styles.botaoReset}>
+        <Text style={styles.textoBotao}>Resetar</Text>
+      </TouchableOpacity>
+
     </View>
   );
 }
@@ -69,7 +72,7 @@ const styles = StyleSheet.create({
     //OCUPA A TELA TODA
     flex: 1,
     //COR DE FUNDO
-    backgroundColor: '#121212',
+    backgroundColor: '#302d2d89',
     //CENTRALIZA HORIZONTALMENTE
     alignItems: 'center',
     //CENTRALIZA VERTICALMENTE
@@ -83,7 +86,7 @@ const styles = StyleSheet.create({
     //TAMANHO DA FONTE
     fontSize: 32,
     //COR DO TEXTO
-    color: '#00ff88',
+    color: '#000000ff',
     //TEXTO EM NEGRITO
     fontWeight: 'bold',
     //ESPAÇO ABAIXO
@@ -119,10 +122,10 @@ const styles = StyleSheet.create({
     //ESPAÇO ENTRE BOTÕES
     marginHorizontal: 10,
   },
-//ESTILO DOS BOTÕES +1 E -1
+  //ESTILO DOS BOTÕES +1 E -1
   botao: {
     //COR DO BOTÃO
-    backgroundColor: '#00ff88',
+    backgroundColor: '#00a2ffcd',
     //ESPAÇAMENTO VERTICAL
     paddingVertical: 15,
     //ESPAÇAMENTO HORIZONTAL
@@ -136,7 +139,7 @@ const styles = StyleSheet.create({
   //ESTILO DO BOTÃO RESETAR
   botaoReset: {
     //COR VERMELHA
-    backgroundColor: '#ff3b30',
+backgroundColor: '#ff0d00ff',
     //ESPAÇAMENTOS
     paddingVertical: 15,
     paddingHorizontal: 40,

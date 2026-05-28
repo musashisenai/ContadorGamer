@@ -30,8 +30,9 @@ export default function Jogador1() {
     function diminuir() {
     //Pega o valor auto e soma +1
 
-    if(pontos > 0)
+    if(pontos > 0) {
     setPontos(pontos - 1);
+    }
   }
   //Função para resetar o contaddor
   function resetar() {
@@ -72,7 +73,7 @@ const styles = StyleSheet.create({
     //OCUPA A TELA TODA
     flex: 1,
     //COR DE FUNDO
-    backgroundColor: '#302d2d89',
+    backgroundColor: '#00000089',
     //CENTRALIZA HORIZONTALMENTE
     alignItems: 'center',
     //CENTRALIZA VERTICALMENTE

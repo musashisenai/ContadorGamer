@@ -31,7 +31,7 @@ export default function APP() {
 
           component={Jogador1}
         />
-
+        {/* Tela do Jogador2 */}
         <Drawer.Screen
           // nome que aparece no menu
           name="2 Jogador"
